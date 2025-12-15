@@ -1,0 +1,25 @@
+# Diretórios e arquivos de ambiente virtual (Virtual Environments)
+# Estes são os locais onde o Python guarda as dependências instaladas (pip install).
+# O Render instalará as dependências com base no seu requirements.txt.
+venv/
+.venv/
+env/
+
+# Arquivos de cache e de compilação do Python
+# Estes são criados automaticamente pelo Python e não devem ser versionados.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de log e de banco de dados temporário
+# Útil se você usar um banco de dados SQLite localmente.
+*.log
+*.db
+
+# Arquivos gerados pelo VS Code
+.vscode/
+
+# Configurações locais e informações confidenciais
+# Isso é importante se você usar um arquivo .env para variáveis de ambiente locais.
+.env
